@@ -1,10 +1,9 @@
-import webrepl
 import network
 from secrets import SSID, PASSWORD
 from machine import Pin
 import time
 
-BOOT = False
+BOOT = True
 
 def boot():
     status_led = Pin(0, Pin.OUT)
@@ -36,8 +35,6 @@ def boot():
 
     status_led.on()
     print("Connected to WiFi:", wlan.ifconfig())
-
-    webrepl.start()
 
 if BOOT:
     boot()

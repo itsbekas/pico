@@ -1,2 +1,10 @@
 secrets.py
 *_secrets.py
+
+# Deployment directories
+deploy/
+build/
+
+# Pico runtime files
+.spotify_access_token
+.spotify_refresh_token
